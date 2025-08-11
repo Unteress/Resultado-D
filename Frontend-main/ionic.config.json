@@ -1,0 +1,7 @@
+{
+  "name": "saborIAFrontend",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
